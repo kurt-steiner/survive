@@ -198,7 +198,8 @@ $
 
 原先的格林公式中，封闭曲线是在二维平面上的，如果曲线是在三维空间中的呢？应该使用斯托克斯公式，把第二类线积分转为第二类面积分\
 在三维空间中，
-+ #highlight[分段光滑，封闭的]曲线$L$围成了闭合区域$D$\
++ #highlight[分段光滑，封闭的]曲线$L$围成了闭合区域$D$
++ 曲线的方向 与 闭合区域的方向 符合 右手定则，即初中学过的右手螺旋定理 
 + 有变力$arrow(F) = (P(x, y, z), Q(x, y, z), R(x, y, z))$，\
 + 规定正方向为 ——— 从$z > 0$上往$z<0$看，曲线方向为逆时针；当曲线方向为正时，计算出积分结果后不需要取反
 
@@ -211,6 +212,7 @@ $
     = integral.double_(D) (frac(partial R, partial y) - frac(partial Q, partial z)) dif y dif z + (frac(partial R, partial x) - frac(partial P, partial z)) dif x dif z + (frac(partial Q, partial x) - frac(partial P, partial y)) dif x dif y
 $
 
+其中这个类似行列式的东西，不需要真的像行列式那样展开算式\
 并且对每个积分部分也要考虑正负，参考曲面法向量各个分量的正负
 
 #line(length: 100%, stroke: black.transparentize(80%))
