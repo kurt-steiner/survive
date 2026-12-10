@@ -94,7 +94,7 @@ end
 
     现在有随机变量 $X ~ chi^2(m), Y ~ chi^2(n)$，我们构造随机变量 $F$，有
     $
-    F = frac(X "/" m, Y "/" m) ~ F(m, n)
+    F = frac(X "/" m, Y "/" n) ~ F(m, n)
     $
   ]
 )
