@@ -1,5 +1,7 @@
 # Survive 尝试专业课笔记
 
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
 ## 介绍
 
 这个项目从2025年12月份开始做，现在是2026年8月27日\
